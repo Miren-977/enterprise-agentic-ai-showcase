@@ -68,6 +68,26 @@ The system separates presentation, application logic, AI orchestration, knowledg
 
 Its modular design supports extensibility, maintainability and reduced dependency on individual LLM providers.
 
+```mermaid
+flowchart TD
+    A["Customer Chat Interface"] --> B["Application Layer"]
+    B --> C["AI Orchestration · LangGraph"]
+
+    C --> D["Custom RAG Engine"]
+    C --> E["LLM Provider Layer"]
+    C --> F["Modular Plugin Layer"]
+
+    D --> G["Domain Knowledge Base"]
+    E --> H["OpenAI / Anthropic"]
+    F --> I["External Tools & Services"]
+
+    C --> J["Response & Source Citations"]
+
+    B -.-> K["Supabase · Planned"]
+    B -.-> L["Human Handover · Planned"]
+    B -.-> M["Shared Inbox · Planned"]
+```
+
 ## Technology Stack
 
 | Component | Technology |
@@ -142,4 +162,30 @@ This project represents an independently developed technical platform with poten
 
 ## Source Code & Intellectual Property
 
-This repository serves
+This repository serves as the public showcase and technical presentation of the platform.
+
+The underlying application source code, proprietary implementation and internal system components are maintained in a private repository.
+
+Technical demonstrations, business inquiries and collaboration opportunities are welcome.
+
+## Technical Documentation
+
+- [Architecture Overview](docs/architecture-overview.md)
+- [Development Roadmap](docs/development-roadmap.md)
+
+## Author
+
+**Miren-977**
+
+Independent AI Product Developer
+
+## License
+
+Copyright (c) 2026 Miren-977.
+All rights reserved.
+
+No permission is granted to reproduce, redistribute or commercially use the proprietary software or original project materials without prior written authorization.
+
+Third-party components remain subject to their respective licenses.
+
+See [LICENSE](LICENSE) for further details.

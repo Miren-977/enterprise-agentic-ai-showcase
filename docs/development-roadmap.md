@@ -110,10 +110,6 @@ Development is currently transitioning towards persistent data management, human
 
 The platform has not yet been validated for production-scale workloads or commercial service-level commitments.
 
-## Live Demonstration
-
-[Explore the Enterprise Agentic AI Platform](https://enterprise-agentic-ragchat.netlify.app/)
-
 ---
 
 Copyright (c) 2026 Miren-977.  

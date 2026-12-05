@@ -6,13 +6,17 @@ An enterprise-oriented conversational AI platform designed to combine intelligen
 
 The platform is built around a modular, extensible architecture designed to support different business domains, AI providers and communication channels.
 
-## Live Demo
+**Live Demo — Currently under development.**
 
-**[Explore the Interactive Platform](https://enterprise-agentic-ragchat.netlify.app/)**
+## Platform Screenshots
 
-The current demonstration uses Resonance Rights Agency (RRA), a fictional music rights and royalty administration company, to showcase domain-specific customer support and intelligent knowledge retrieval.
+### Customer Chat
 
-The underlying platform is designed to be adaptable to other industries and business environments.
+![Customer Chat](assets/customer-chat.png)
+
+### RAG Source Citations
+
+![Source Citations](assets/customer-chat-citations.png)
 
 ## Core Capabilities
 

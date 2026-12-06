@@ -6,8 +6,14 @@ An enterprise-oriented conversational AI platform designed to combine intelligen
 
 The platform is built around a modular, extensible architecture designed to support different business domains, AI providers and communication channels.
 
-**Live Demo — Currently under development.**
+### Live Demo
 
+[Enterprise Agentic RAGChat](https://enterprise-agentic-ragchat.netlify.app/)
+
+**Status:** Active — Under development.
+
+Access is restricted to authorized demo users and administrators.
+Demo access codes are available upon request.
 ## Platform Screenshots
 
 ### Customer Chat
